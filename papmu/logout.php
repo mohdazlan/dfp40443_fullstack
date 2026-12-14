@@ -1,5 +1,5 @@
 <?php
 session_start();
-session_destry();
+session_destroy();
 header('Location: login.php');
 ?>
